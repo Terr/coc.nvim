@@ -179,6 +179,8 @@ export class Dialogs {
               resolve(text)
             }, 20)
           })
+
+          setTimeout(() => resolve(""), 5000)
         })
       })
     } else {
